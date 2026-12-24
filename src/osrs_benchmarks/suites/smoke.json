@@ -2,6 +2,6 @@
   "description": "A quick check that a revision builds and runs: the canonical smoke tier, once.",
   "scenarios": [{"suite": "canonical", "tier": "smoke"}],
   "warmup": [],
-  "backends": ["legacy", "astar"],
+  "backends": ["astar"],
   "repetitions": 1
 }

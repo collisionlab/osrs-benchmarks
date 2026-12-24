@@ -2,6 +2,6 @@
   "description": "The canonical corpus's standard tier: 135 routes with every canonical account.",
   "scenarios": [{"suite": "canonical", "tier": "standard"}],
   "warmup": [{"suite": "canonical", "tier": "smoke"}],
-  "backends": ["legacy", "astar"],
+  "backends": ["astar"],
   "repetitions": 3
 }
