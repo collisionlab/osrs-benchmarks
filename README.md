@@ -1,7 +1,7 @@
 # osrs-benchmarks
 
-Benchmarks for the [Shortest Path](https://github.com/Skretzo/shortest-path) plugin's two Java
-pathfinders, `legacy` and `astar`, over every scenario
+Benchmarks for the [Shortest Path](https://github.com/Skretzo/shortest-path) plugin's A* Java
+pathfinder (`astar`), over every scenario
 [shortest-path-tooling](https://github.com/osrs-pathfinding/shortest-path-tooling) defines. Every
 run is uploaded to ClickHouse on `ops` and charted in Grafana at https://grafana.collisionlab.world
 (*Java pathfinders* for the nightly trend, *Compare runs* for any two runs).
